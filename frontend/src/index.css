@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.gantt-bar { height: 32px; border-radius: 4px; margin-bottom: 6px; }
